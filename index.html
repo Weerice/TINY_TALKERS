@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TINY TALKERS | Онлайн-школа английского языка Катерины Востриковой</title>
+<meta name="description" content="Английский для детей от 3 лет, подростков и взрослых. Методика I Love English, пары, мини-группы и индивидуальные занятия онлайн. Выберите программу и рассчитайте стоимость.">
+<meta name="theme-color" content="#FAF8F5">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TINY TALKERS | Английский для детей и взрослых">
+<meta property="og:description" content="От первой песенки до свободного разговора. Выберите ступень, рассчитайте стоимость и запишитесь на пробный урок.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 44'%3E%3Cpath fill='%23142b26' d='M47 25a15 14 0 0 1-3 8l2 8-9-3a15 14 0 1 1 10-13'/%3E%3Cpath fill='%23d96b43' stroke='%23faf8f5' stroke-width='2' d='M1 17C1 8 8 2 18 2s17 6 17 15-8 15-17 15q-3 0-6-1l-10 4 3-9q-4-4-4-9Z'/%3E%3Cpath stroke='white' stroke-width='4' stroke-linecap='round' d='M11 17h0m7 0h0m7 0h0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+<script async src="https://cdn.tailwindcss.com" onload="tailwind.config={corePlugins:{preflight:false}}"></script>
+<script async id="three" src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<style>
+:root{--ink:#142B26;--milk:#FAF8F5;--clay:#D96B43;--gold:#C89B54;--line:#142b261a;--quiet:#50625c;--serif:'Cormorant Garamond','Times New Roman',serif;--curve:cubic-bezier(.21,.72,.24,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color:var(--ink);background:var(--milk);font:500 16px/1.6 Manrope,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,fieldset,legend{margin:0;padding:0;border:0}
+a,button,input,textarea,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+a{text-decoration:none}
+button{border:0;background:none;padding:0}
+button,a,input,select{touch-action:manipulation}
+button,a{transition:background .25s,color .25s,transform .28s var(--curve),box-shadow .3s}
+:focus-visible{outline:3px solid #c78629;outline-offset:4px}
+::selection{background:#ffcfb2;color:var(--ink)}
+svg{display:block;flex:none}
+.ico{width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1180px,90%);margin:auto}
+.flexrow,.brand,.btn,.tag,.fact,.mark,.label,.close,.round{display:flex;align-items:center}
+.flexrow{justify-content:space-between}
+.brand{font-size:20px;font-weight:800;letter-spacing:-.055em;gap:10px;line-height:1;white-space:nowrap}
+.brand svg{width:44px;height:40px}
+.btn,.round,.close,.mark{justify-content:center}
+.btn{display:inline-flex;gap:13px;border-radius:99px;background:var(--ink);color:white;min-height:54px;padding:0 27px;font-size:15px;font-weight:700;line-height:1.3}
+.btn:hover{background:#254b41;transform:translateY(-2px);box-shadow:0 8px 20px #16362d18}
+.btn:active{transform:translateY(1px)}
+.btn .ico{transition:transform .28s}
+.btn:hover .arrow{transform:translateX(4px)}
+.btn.fire{background:var(--clay);box-shadow:0 7px 20px #cb5c3229}
+.btn.fire:hover{background:#c25431;box-shadow:0 10px 24px #cb5c3238}
+.btn.light{color:var(--ink);border:1px solid #142b2645;background:#fff9}
+.btn.light:hover{background:white;border-color:var(--ink)}
+.top{position:relative;z-index:5}
+.top .wrap{height:84px;border-bottom:1px solid var(--line);width:min(1300px,90%)}
+.top .btn{min-height:44px;font-size:14px;padding:0 22px}
+.navlinks{display:flex;gap:clamp(22px,3vw,48px);font-size:14px;font-weight:600}
+.navlinks a:hover,.textlink:hover,footer a:hover{color:var(--clay)}
+.menu{display:none}
+.hero{isolation:isolate;position:relative;text-align:center;overflow:hidden;padding:clamp(30px,3.8vh,60px) 0 25px;margin-bottom:-25px}
+.hero:before{content:'';position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse 42% 34% at 63% 70%,#ffe1c1a6,transparent),radial-gradient(ellipse 43% 38% at 31% 73%,#d0e5dba8,transparent),radial-gradient(ellipse 40% 40% at 100% 53%,#fae2cf66,transparent),linear-gradient(180deg,#fff5,transparent 58%)}
+.intro{position:relative;z-index:2;animation:rise .95s var(--curve) both;pointer-events:none}
+.intro>*{pointer-events:auto}
+.tag{display:inline-flex;gap:10px;justify-content:center;padding:8px 18px;font-size:13px;font-weight:600;background:#fff9;box-shadow:0 3px 14px #4e391407;border:1px solid #c89b5442;border-radius:70px;line-height:1.5}
+.tag b{color:var(--clay);font-size:15px;line-height:1}
+.tag svg{color:var(--gold);width:18px;height:18px}
+h1,h2,.display{font-family:var(--serif);font-weight:500;letter-spacing:-.047em;line-height:.98;text-wrap:balance}
+h1{font-size:clamp(54px,min(5.55vw,8.35vh),88px);margin:23px auto 20px}
+h1>span{display:block}
+h1 .mline{white-space:nowrap}
+em{font-family:var(--serif);color:var(--clay);font-weight:500}
+h1 em{position:relative;white-space:nowrap}
+.swoop{position:absolute;left:2%;bottom:-.065em;width:98%;height:.18em;color:var(--gold);pointer-events:none}
+.sub{margin:auto;max-width:855px;font-size:clamp(16px,1.25vw,19px);color:#44564f;font-weight:500;letter-spacing:-.014em;line-height:1.6;text-wrap:balance}
+.actions{display:flex;justify-content:center;gap:14px;margin-top:25px}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.stage{position:relative;isolation:isolate;height:clamp(290px,calc(57vh - 200px),470px);width:100%;margin:1px auto 0;touch-action:pan-y;animation:rise 1.15s .1s var(--curve) both;user-select:none}
+.stage canvas,.waves,.props,.shade{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+.stage canvas{height:100%;width:auto;max-width:none;z-index:1}
+.waves{width:max(100%,1300px);height:120%;z-index:-2}
+.shade{top:94%;width:38%;height:12%;border-radius:100%;background:radial-gradient(ellipse,#61421b34,transparent 66%);filter:blur(7px)}
+.props{width:auto;height:100%;max-width:100%;z-index:2;overflow:visible}
+@keyframes float{to{transform:translateY(-10px) rotate(2deg)}}
+.drift{animation:float 3.8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.drift.alt{animation-delay:-2.3s}
+.glass{border:1px solid var(--line);background:#fffc;backdrop-filter:blur(24px)}
+.dock{display:grid;grid-template-columns:repeat(3,1fr);width:min(1030px,90%);position:relative;border-radius:26px;padding:24px 0;margin:-3px auto 0;box-shadow:0 12px 35px #61411d0a,inset 0 1px white;animation:rise 1.1s .18s var(--curve) both}
+.fact{gap:16px;justify-content:center;text-align:left;font-size:15px;font-weight:700;line-height:1.5}
+.fact+.fact{border-left:1px solid var(--line)}
+.fact small{display:block;color:var(--quiet);font-size:14px;font-weight:500}
+.mark{width:54px;height:54px;border-radius:50%;background:#fae8dc;color:#c55a34;flex:none}
+.mark .ico{width:28px;height:28px;stroke-width:1.5}
+.mint{background:#e2eee8;color:#316854}
+.sand{background:#faf0d9;color:#ae7d34}
+.section{padding-top:clamp(94px,9vw,146px)}
+.label{font-size:12px;font-weight:800;color:#aa4b29;letter-spacing:.14em;text-transform:uppercase;gap:10px;margin-bottom:18px}
+.label:before{content:'';width:22px;height:1px;background:currentColor}
+h2{font-size:clamp(45px,5vw,74px);margin-bottom:38px;line-height:1.02}
+h3{font-size:clamp(22px,2vw,30px);letter-spacing:-.043em;font-weight:700;line-height:1.2}
+.copy{color:#263D38;opacity:1;margin-top:16px;line-height:1.75}
+.bento,.team,.pricing{display:grid;gap:20px}
+.bento{grid-template-columns:1.12fr 1fr}
+.box{padding:clamp(25px,3vw,44px);border-radius:32px;position:relative;overflow:hidden}
+.dark{color:var(--milk);background:radial-gradient(ellipse at 70% 100%,#315e51,transparent 72%),var(--ink)}
+.feature .copy{background:var(--milk);border-radius:16px;padding:15px 18px}
+.steps summary small,.steps .answer,.team .role{color:#263D38;opacity:1}
+.feature{grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between}
+.feature h3{font:500 clamp(38px,3.55vw,56px)/1 var(--serif);letter-spacing:-.025em}
+.audio-art{width:100%;margin:auto 0;overflow:visible}
+.mini-card{background:#f5e9db}
+.bento .mark{margin-bottom:22px;background:#ffffffa8}
+.bento .glass .mark{background:#e2eee8}
+.steps{display:grid;grid-template-columns:.75fr 1.35fr;gap:5%}
+.steps h2{margin-bottom:25px}
+.steps .copy{max-width:315px}
+details{border-top:1px solid #142b2630}
+details:last-child{border-bottom:1px solid #142b2630}
+summary{display:flex;align-items:center;gap:22px;padding:26px 0;list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary strong{font-size:clamp(19px,1.9vw,27px);letter-spacing:-.04em;line-height:1.25}
+summary small{display:block;color:var(--quiet);font-size:14px;margin-top:3px}
+.num{font:italic 500 24px var(--serif);color:#ab5231}
+.round,.close{width:42px;height:42px;flex-shrink:0;border-radius:50%;background:#fff;border:1px solid var(--line);margin-left:auto;transition:.3s}
+[open] .round{background:var(--ink);color:white;transform:rotate(45deg)}
+summary:hover .round,.close:hover{background:var(--clay);color:white}
+.answer{margin:-7px 46px 28px;color:var(--quiet)}
+details[open] .answer{animation:lift .42s var(--curve)}
+.textlink{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:14px}
+.answer .textlink{margin-top:18px}
+.pricing{grid-template-columns:1.42fr 1fr;align-items:start}
+.options{display:grid;gap:30px}
+.options legend{font-weight:700;font-size:17px;margin-bottom:13px;letter-spacing:-.025em}
+.options legend span{color:#ae5433;font-size:13px;margin-right:8px}
+fieldset{min-width:0}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pick{display:flex;position:relative;min-width:0;cursor:pointer}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.pick span{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:15px;font-weight:700;line-height:1.35;gap:5px;padding:15px 3px;border-radius:16px;background:#faf9f7;border:1px solid var(--line);transition:.25s}
+.pick small{font-weight:500;color:var(--quiet);font-size:12px}
+.pick:hover span{border-color:var(--gold)}
+.pick input:checked+span{background:#e6f0eb;border-color:#235548;box-shadow:inset 0 0 0 .5px #235548}
+.pick input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.pick input:disabled+span{color:#50625c;cursor:not-allowed;background:#ece9e6;border-color:transparent;text-decoration:line-through}
+.pick .deal{color:#ad4b28;font-weight:800}
+#hint{font-size:13px;margin:12px 0 -7px;color:#a54826}
+.total{align-self:stretch;display:flex;flex-direction:column}
+.total .label,.cta .label{color:#f3c987}
+.total h3{font:500 38px/1.1 var(--serif);letter-spacing:-.02em}
+.bill{margin:26px 0 22px;font-size:15px}
+.bill div{display:flex;justify-content:space-between;align-items:center;padding:8px 0;gap:10px}
+.bill dt{color:#dbe4e0}
+.bill dd{margin:0;text-align:right;font-weight:700}
+.cost{border-top:1px solid #ffffff3d;padding-top:20px;margin-top:auto}
+.cost .display{font-size:clamp(48px,4.6vw,72px);margin:8px 0 25px;display:block;font-variant-numeric:lining-nums}
+#saving{color:#fed8a0;font-size:14px}
+.total .btn{width:100%;padding:0 12px}
+.team{grid-template-columns:1.13fr 1fr;align-items:start}
+.person:last-child{background:#e7efea;margin-top:48px}
+.initial{width:91px;height:91px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,#ffe1c4,#f6cdb5);color:#8e4228;font:italic 500 39px var(--serif);letter-spacing:-.06em;box-shadow:inset 0 0 0 5px #ffffff57}
+.person:last-child .initial{background:linear-gradient(140deg,#fff4d6,#efd6ac);color:#785828}
+.person h3{margin:26px 0 5px}
+.role{font-size:14px;font-weight:700;color:#9c4529}
+.person:last-child .role{color:#263D38}
+.badges{display:flex;gap:7px;flex-wrap:wrap;margin-top:26px}
+.badges span{background:#faf3ea;border:1px solid #c89b5440;border-radius:60px;font-size:13px;padding:6px 12px;font-weight:700}
+.person:last-child .badges span{background:#fff9;border-color:var(--line)}
+.cta{margin-top:105px;text-align:center;padding:68px 20px}
+.cta .label{justify-content:center}
+.cta .label:before{display:none}
+.cta h2{margin:0 auto 30px}
+.cta em{color:#f4c892}
+.cta:before,.cta:after{content:'';position:absolute;width:60%;height:90%;border:1px solid #f1c67963;border-radius:100%;transform:rotate(-30deg);left:-37%;top:15%;pointer-events:none}
+.cta:after{left:78%;top:0;box-shadow:0 10px 0 10px #ffffff0a}
+footer{padding:60px 0 38px}
+.foot{border-top:1px solid var(--line);margin-top:26px;padding-top:24px;gap:15px;color:var(--quiet);font-size:13px}
+.under{text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.under:hover{color:#b04c2b}
+[hidden]{display:none!important}
+dialog{background:var(--milk);color:inherit;border:0;border-radius:28px;margin:auto;padding:0;width:min(510px,94%);max-height:92dvh;overscroll-behavior:contain;box-shadow:0 30px 100px #102e2744}
+dialog[open]{animation:rise .3s var(--curve)}
+dialog::backdrop{background:#10201dc2;backdrop-filter:blur(6px)}
+body:has(dialog[open]){overflow:hidden}
+.inside{padding:32px}
+.close{float:right;width:36px;height:36px}
+.close .ico{transform:rotate(45deg)}
+dialog h2{font-size:40px;margin:0 32px 20px 0;line-height:1.06}
+dialog .label{margin-top:5px}
+form{display:grid;gap:15px}
+.field,form legend{display:block;font-size:14px;font-weight:700}
+.field input,select,textarea{border-radius:13px;padding:12px 14px;border:1px solid #142b2633;background:white;width:100%;font-size:16px;font-weight:500;margin-top:6px}
+.field input::placeholder{color:#677873}
+form .choices{grid-template-columns:1fr 1fr;margin-top:6px}
+form .pick span{padding:12px}
+.plan{font-size:14px;line-height:1.5;border-radius:16px;background:#e6efe9;padding:14px 16px}
+.plan b{display:block}
+.plan button{font-size:13px;margin-top:6px}
+.consent{display:flex;gap:10px;align-items:start;font-size:13px}
+.consent input{accent-color:var(--ink);width:19px;height:19px;flex-shrink:0;margin:1px 0}
+.note{font-size:13px;color:var(--quiet);line-height:1.55}
+#status{background:#ffede4;color:#80381f;padding:12px 15px;border-radius:12px;overflow-wrap:anywhere}
+#signup[aria-busy="true"] .btn{cursor:progress;background:#914427}
+#confirmed{text-align:center;padding:18px 0 4px;color:#263D38}
+#confirmed .mark{margin:0 auto 21px;width:68px;height:68px}
+#confirmed h2{margin:0 auto 12px;color:var(--ink)}
+#confirmed p{max-width:330px;margin:0 auto 24px;line-height:1.65}
+#confirmed button{min-width:170px}
+#demoReceipt{margin:-4px 0 22px;text-align:left;background:#e8f0eb;border:1px solid var(--line);border-radius:18px;padding:15px 18px;font-size:14px}
+#demoReceipt dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;line-height:1.55}
+#demoReceipt dt{color:#405a51}
+#demoReceipt dd{margin:0;text-align:right;font-weight:700;overflow-wrap:anywhere}
+#demoPlan{display:block;font-size:13px;font-weight:500;margin-top:3px}
+#demoNote{display:block;margin-top:13px;padding-top:12px;border-top:1px solid #142b2626;font-size:12px;text-align:center}
+@media(max-width:480px){#confirmed{padding-top:6px}#demoReceipt{padding:13px;font-size:13px}#demoReceipt dl{gap:7px 8px}#confirmed .mark{margin-bottom:13px;width:54px;height:54px}}
+.legal{width:min(680px,94%);font-size:15px;overflow-wrap:anywhere}
+.legal p{margin:12px 0;color:var(--quiet)}
+.legal h3{font-size:19px;margin-top:24px}
+.legal .btn{margin-top:20px}
+.reveal{opacity:1}
+@keyframes lift{from{transform:translateY(17px)}to{transform:none}}
+.reveal.arrived{animation:lift .68s var(--curve)}
+@media(max-height:880px) and (min-width:881px){
+.top .wrap{height:72px}.hero{padding-top:22px}h1{margin:14px auto 16px}.stage{height:clamp(258px,calc(70vh - 278px),328px)}.actions{margin-top:17px}.dock{padding:16px 0}.sub{font-size:16px}.actions .btn{min-height:50px}
+}
+@media(min-width:881px) and (min-height:881px) and (max-height:980px){
+ .top .wrap{height:78px}h1{margin:17px auto 18px}.actions{margin-top:21px}.dock{padding:19px 0}
+}
+@media(min-width:881px) and (max-height:750px){
+ .hero{padding-top:16px}.top .wrap{height:64px}h1{font-size:min(5.55vw,7.9vh)}.dock{padding:13px 0}.tag{padding:5px 16px}
+}
+@media(max-width:1020px){
+.wrap,.dock,.top .wrap{width:92%}.brand{font-size:18px}.navlinks{gap:21px}.box{padding:27px}.pricing{grid-template-columns:1.37fr 1fr}.steps{grid-template-columns:1fr 1.8fr;gap:4%}.fact{gap:10px}.fact .mark{width:45px;height:45px}.tag{font-size:12px}
+}
+@media(max-width:880px){
+.navlinks{display:none;position:absolute;top:calc(100% + 6px);right:4%;left:4%;border:1px solid var(--line);background:#fffefa;box-shadow:0 20px 45px #16332621;flex-direction:column;padding:10px 22px;border-radius:20px;gap:0}
+.navlinks.open{display:flex}.navlinks a{padding:13px 0}.navlinks a+a{border-top:1px solid var(--line)}
+.menu{display:flex;margin-left:12px}.top .btn{margin-left:auto}.top .wrap{height:73px}
+h1{font-size:6.25vw}.sub{max-width:660px}.sub br{display:none}.stage{height:36vw;min-height:272px}
+.bento,.pricing,.steps{grid-template-columns:1fr}.bento{grid-template-columns:1fr 1fr}.feature{grid-column:span 2;display:grid;grid-template-columns:1.1fr 1fr;gap:24px}
+.steps{gap:32px}.steps .copy{max-width:510px}.steps h2 br{display:none}.team{grid-template-columns:1fr 1fr}
+.fact{flex-direction:column;text-align:center;font-size:14px}.fact small{font-size:13px}.padded{padding:0 4%}
+}
+@media(max-width:620px){
+.wrap,.top .wrap,.dock{width:calc(100% - 32px)}.top .wrap{height:64px}.top .btn{min-height:37px;font-size:12px;padding:0 14px;gap:5px}.top .arrow{display:none}
+.brand{font-size:15px;gap:5px;letter-spacing:-.05em}.brand svg{width:34px}.menu{margin-left:8px;width:36px;height:36px}
+.hero{padding-top:23px}.tag{display:inline-grid;gap:0;padding:6px 17px;border-radius:22px;font-size:11.5px;line-height:1.55}.tag svg,.tag b{display:none}
+h1{font-size:clamp(37px,9.95vw,56px);line-height:1.005;margin:20px auto 17px;letter-spacing:-.04em}
+h1 span{display:contents}h1 em{display:inline-block}h1 .mline{display:block}
+.sub{font-size:14px;line-height:1.6;max-width:430px;text-wrap:pretty;padding:0 4px}
+.actions{margin-top:21px;gap:10px;align-items:center;flex-direction:column}.actions .btn{min-height:48px;width:min(314px,100%);font-size:14px;padding:0 12px}
+.stage{height:clamp(194px,51vw,276px);min-height:0;margin:3px 0}.props{max-width:none;width:124%;height:auto}.waves{width:790px}.shade{width:70%}
+.dock{padding:15px 0;grid-template-columns:1fr 1fr 1.1fr;border-radius:20px}
+.fact{font-size:11px;gap:7px;padding:0 4px;line-height:1.35;justify-content:flex-start}.fact small{font-size:10px;margin-bottom:3px}.fact .mark{width:37px;height:37px}.fact .ico{width:22px}
+.section{padding-top:78px}h2{font-size:clamp(39px,10.5vw,55px);margin-bottom:25px}.label{font-size:11px;margin-bottom:13px}
+.team,.bento,.feature{display:flex;flex-direction:column;gap:14px}.box{padding:24px 20px;border-radius:24px}.copy,.answer{font-size:15px;line-height:1.65}
+.feature h3{font-size:36px}.audio-art{max-height:210px;margin:auto}.bento .mark{margin-bottom:16px}.steps{gap:25px}.steps h2{margin-bottom:15px}
+summary{padding:21px 0;gap:14px}summary small{font-size:13px}.round{width:36px;height:36px}.answer{margin:0 6px 22px 0}
+.options{padding:22px 13px;gap:22px}.options legend{font-size:15px}.choices{gap:5px}.options .pick span{font-size:clamp(11px,3.1vw,15px);border-radius:12px;padding:13px 1px}.options .pick small{font-size:10px}
+.options .formats{grid-template-columns:1fr;gap:7px}.formats .pick span{flex-direction:row;justify-content:space-between;padding:13px 16px;font-size:14px}.formats .pick small{font-size:12px}
+.pricing{gap:12px}.bill{margin:16px 0}.person:last-child{margin:0}.cta{margin-top:70px;padding:44px 16px}.cta:before,.cta:after{opacity:.3}
+footer{padding:40px 0 30px}.foot{flex-direction:column;align-items:start;gap:9px;font-size:12px}footer .textlink{font-size:13px}
+.inside{padding:22px 18px}dialog h2{font-size:33px}form{gap:12px}.legal{font-size:14px}.btn{font-size:14px}
+}
+@media(max-height:815px) and (max-width:400px){
+ .hero{padding-top:17px}.tag{font-size:11px;padding:4px 14px}
+ h1{margin:15px auto 13px}.actions{margin-top:15px;gap:8px}.actions .btn{min-height:44px}
+ .sub{line-height:1.52}.dock{padding:12px 0}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body id="start">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="logo" viewBox="0 0 48 44">
+<path fill="#142B26" d="M47 25a15 14 0 0 1-3 8l2 8-9-3a15 14 0 1 1 10-13"/>
+<path fill="#D96B43" stroke="#faf8f5" stroke-width="2.2" d="M1 17C1 8 8 2 18 2s17 6 17 15-8 15-17 15q-3 0-6-1l-10 4 3-9q-4-4-4-9Z"/>
+<g fill="white"><circle cx="11" cy="17" r="1.8"/><circle cx="18" cy="17" r="1.8"/><circle cx="25" cy="17" r="1.8"/></g>
+</symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C13.6 9 15 10.4 24 12c-9 1.6-10.4 3-12 12C10.4 15 9 13.6 0 12 9 10.4 10.4 9 12 0"/></symbol>
+<symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6.5h8M8 11h.1m3.9 0h.1m3.9 0h.1M8 14.5h.1m3.9 0h.1m3.9 0V18M8 18h.1m3.9 0h.1"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15M5 8l4 .8M5 12l4 .8m6-4 4-.8m-4 4.8 4-.8"/></symbol>
+<symbol id="group" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0M5 5a3 3 0 0 0 0 6m14-6a3 3 0 0 1 0 6M1 18a5 5 0 0 1 4-5m18 5a5 5 0 0 0-4-5"/></symbol>
+<symbol id="hat" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6m3-1v6"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C9 18 2 14 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 6-7 10-10 13Z"/></symbol>
+<symbol id="film" viewBox="0 0 24 24"><path d="M3 10v10q0 1 1 1h16q1 0 1-1V10H3L2 6l18-4 1 4-18 4M7 5l3 3m3-4 3 3"/><path d="m10 13 4 2.5-4 2.5Z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<linearGradient id="tangerine" x2=".28" y2="1"><stop stop-color="#ffcca0"/><stop offset=".18" stop-color="#ff9767"/><stop offset=".67" stop-color="#eb7445"/><stop offset=".94" stop-color="#c54c23"/><stop offset="1" stop-color="#fc935f"/></linearGradient>
+<linearGradient id="brass" x2="1" y2=".6"><stop stop-color="#ae702c"/><stop offset=".25" stop-color="#f8d69e"/><stop offset=".6" stop-color="#ffedc5"/><stop offset="1" stop-color="#c1853f"/></linearGradient>
+<linearGradient id="ivory" x2=".3" y2="1"><stop stop-color="white"/><stop offset=".7" stop-color="#fff8eb"/><stop offset="1" stop-color="#ebcda2"/></linearGradient>
+<filter id="elevation" x="-60%" width="220%" y="-70%" height="260%"><feDropShadow dx="3" dy="13" stdDeviation="10" flood-color="#9c441c" flood-opacity=".19"/></filter>
+</defs>
+</svg>
+<header class="top">
+<div class="wrap flexrow">
+<a href="#start" class="brand"><svg aria-hidden="true"><use href="#logo"/></svg>TINY TALKERS</a>
+<nav class="navlinks" id="nav" aria-label="По сайту">
+<a href="#method">Методика</a><a href="#levels">Ступени</a><a href="#price">Калькулятор</a><a href="#team">Команда</a>
+</nav>
+<button class="btn" data-trial>Пробный урок <svg aria-hidden="true" class="ico arrow"><use href="#up"/></svg></button>
+<button class="menu round" aria-label="Меню" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" class="ico"><use href="#bars"/></svg></button>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="wrap intro">
+<div class="tag" role="note"><svg aria-hidden="true" class="ico"><use href="#star"/></svg><span>Онлайн-школа английского языка</span><b>•</b><span>Дети от 3 лет, подростки и взрослые</span></div>
+<h1><span><span class="mline">Английский язык,</span> который дети</span> <span><em>любят и понимают<svg class="swoop" viewBox="0 0 390 15" preserveAspectRatio="none" aria-hidden="true"><path d="M1 13Q152-8 389 10 161 0 1 15" fill="currentColor"/></svg></em> <span class="mline">с первого слова</span></span></h1>
+<p class="sub">Естественное погружение по методике В. Н. Мещеряковой без зубрёжки и стресса:<br> живые занятия в мини-группах до 5 человек, в парах и индивидуально</p>
+<div class="actions"><button class="btn fire" data-trial>Записаться на пробный урок <svg aria-hidden="true" class="ico arrow"><use href="#go"/></svg></button>
+<a class="btn light" href="#price"><svg aria-hidden="true" class="ico"><use href="#calc"/></svg> Рассчитать стоимость</a></div>
+</div>
+<div class="stage" aria-hidden="true">
+<svg class="waves" viewBox="0 0 1500 420" preserveAspectRatio="none">
+<defs><linearGradient id="wave"><stop stop-color="#ca995d" stop-opacity=".48"/><stop offset=".5" stop-color="#cb9558" stop-opacity=".04"/><stop offset="1" stop-color="#ce9751" stop-opacity=".54"/></linearGradient></defs>
+<g fill="none" stroke="url(#wave)">
+<path d="M-50 85Q150 380 730 225T1550 86"/><path d="M-50 124C315 483 944 38 1550 200"/>
+<path d="M-50 310Q365 48 750 197T1550 210"/><path d="M-50 325Q295 87 750 214T1550 245" opacity=".56"/>
+</g></svg>
+<div class="shade"></div>
+<svg class="props" viewBox="0 0 1120 360">
+<g transform="translate(189 67) rotate(-12)">
+<g class="drift" filter="url(#elevation)">
+<path d="M46 3H99Q143 3 143 44T100 85L91 85Q89 96 107 108Q83 109 68 85H45Q1 85 1 44T46 3" fill="#b74826"/>
+<path d="M46 0H99Q143 0 143 40T100 80H88Q90 96 107 105Q81 104 69 80H45Q0 80 0 40T46 0" fill="url(#tangerine)" stroke="#ffae7e" stroke-width="1.4"/>
+<path d="M10 26Q22 2 52 6H96" fill="none" stroke="#ffe0bf" stroke-width="2.5" opacity=".5" stroke-linecap="round"/>
+<text x="71" y="51" fill="#a33a1e" opacity=".48" text-anchor="middle" font-family="Manrope,Arial" font-weight="800" font-size="33" letter-spacing="-1">Hello!</text>
+<text x="71" y="49" fill="#fffdf3" text-anchor="middle" font-family="Manrope,Arial" font-weight="800" font-size="33" letter-spacing="-1">Hello!</text>
+</g></g>
+<path d="M775 277C851 293 968 231 903 195C840 160 813 282 934 110" fill="none" stroke="#bb8044" stroke-width="1.65" stroke-linecap="round" stroke-dasharray="6 8" opacity=".85"/>
+<g transform="translate(837 43) rotate(-10 80 50)">
+<g class="drift alt" filter="url(#elevation)" stroke-linejoin="round" stroke-width="1.2">
+<path d="M2 32 156 7 62 56Z" fill="url(#ivory)" stroke="#d8ae75"/>
+<path d="M62 56 156 7 77 103Z" fill="url(#brass)" stroke="#c6985f"/>
+<path d="M77 103 83 63 156 7Z" fill="#b48049"/>
+<path d="M83 63 156 7 135 98Z" fill="url(#ivory)" stroke="#d4ab73"/>
+<path d="m4 32 58 23 92-47M84 63l51 34" stroke="white" fill="none" stroke-width="2"/>
+</g></g>
+<g color="#cb9448">
+<use href="#star" x="120" y="170" width="21" height="27"/>
+<use href="#star" x="147" y="167" width="9" height="9"/>
+<use href="#star" x="381" y="33" width="18" height="22"/>
+<use href="#star" x="727" y="263" width="25" height="32"/>
+<use href="#star" x="750" y="258" width="10" height="10"/>
+<use href="#star" x="1020" y="204" width="20" height="24"/>
+<use href="#star" x="729" y="53" width="14" height="14"/>
+</g></svg>
+</div>
+<div class="dock glass bg-white/80 backdrop-blur-xl border-[#142B26]/10">
+<div class="fact"><div class="mark"><svg aria-hidden="true" class="ico"><use href="#book"/></svg></div><div><small>Методика</small>I Love English</div></div>
+<div class="fact"><div class="mark mint"><svg aria-hidden="true" class="ico"><use href="#group"/></svg></div><div><small>Мини-группы</small>до 5 учеников</div></div>
+<div class="fact"><div class="mark sand"><svg aria-hidden="true" class="ico"><use href="#hat"/></svg></div><div><small>Преподаватели</small>МГУ и Гренобля</div></div>
+</div>
+</section>
+<section class="section wrap" id="method">
+<div class="reveal"><div class="label">Методика I Love English</div>
+<h2>Сначала слышу, <em>потом говорю</em></h2></div>
+<div class="bento">
+<article class="box dark feature reveal">
+<div><h3>Естественное погружение как в родной язык</h3>
+<p class="copy">На занятии дети слушают песенку, угадывают движения и подпевают. Знакомые фразы постепенно переходят в игру и разговор. К чтению подходим, когда ребёнок уже понимает речь на слух и отвечает по-английски.</p></div>
+<svg viewBox="0 0 480 250" class="audio-art" aria-hidden="true">
+<defs>
+<linearGradient id="ear" x2="1" y2=".3"><stop stop-color="#b44420"/><stop offset=".33" stop-color="#f27f51"/><stop offset=".66" stop-color="#ffbb82"/><stop offset="1" stop-color="#d76035"/></linearGradient>
+<g id="cuff"><rect width="34" height="80" x="128" y="122" rx="17" fill="url(#brass)"/><rect width="47" height="105" x="144" y="112" rx="21" fill="url(#ear)"/><rect width="10" height="87" x="181" y="120" rx="5" fill="#ffb481"/></g>
+</defs>
+<g stroke="#c9dbcc" opacity=".28" stroke-width="4" stroke-linecap="round"><path d="M6 118v18m12-30v41m12-70v97m12-75v51m12-34v20m12-43v61m12-82v97m12-68v49m12-34v16m12-22v34M358 115v24m12-30v33m12-49v69m12-44v16m12-30v47m12-77v101m12-81v63m12-46v33m12-60v83m12-58v32m12-23v14"/></g>
+<g transform="rotate(-13 240 130)">
+<path d="M143 155C110-10 370-10 337 155" fill="none" stroke="url(#brass)" stroke-width="11"/>
+<path d="M140 112C152 5 328 5 340 112" fill="none" stroke="url(#tangerine)" stroke-width="23" stroke-linecap="round"/>
+<use href="#cuff" transform="rotate(-9 160 160)"/><use href="#cuff" transform="translate(480 0) scale(-1 1) rotate(-9 160 160)"/></g>
+<g fill="url(#brass)"><path d="M225 124v39c-23-4-25 23-5 17 8-2 10-7 10-15v-31l30-7v27c-22-3-24 23-5 17 8-2 10-7 10-15v-42Z"/></g>
+<g color="#f4cb8a"><use href="#star" x="354" y="34" width="28" height="28"/><use href="#star" x="118" y="180" width="20" height="20"/><use href="#star" x="90" y="59" width="12" height="12"/></g></svg>
+</article>
+<article class="box glass bg-white/80 backdrop-blur-xl border-[#142B26]/10 reveal"><div class="mark mint"><svg aria-hidden="true" class="ico"><use href="#heart"/></svg></div><h3>Бережная адаптация для каждого ребёнка</h3>
+<p class="copy">Можно сначала наблюдать, отвечать жестом, а потом пробовать вслух. Детский психолог помогает подобрать темп и задания. У нас есть опыт работы с детьми с дислексией и СДВГ.</p></article>
+<article class="box mini-card reveal"><div class="mark sand"><svg aria-hidden="true" class="ico"><use href="#film"/></svg></div><h3>Видимый результат без скучных учебников</h3>
+<p class="copy">Сегодня ребёнок узнаёт реплику героя в киноклубе. Завтра сам использует её в разговоре с другом. Так вы замечаете, как растёт понимание речи.</p></article>
+</div>
+</section>
+<section class="section wrap steps" id="levels">
+<div class="reveal"><div class="label">Программа школы</div><h2>Ступени <br><em>обучения</em></h2>
+<p class="copy">Выберите подходящую ступень. На пробном уроке познакомимся и уточним, с чего лучше начать.</p></div>
+<div class="reveal">
+<details name="courses" open>
+<summary><span class="num">01</span><span><strong>SING</strong><small>3-5 лет • 30 мин</small></span><span class="round"><svg aria-hidden="true" class="ico"><use href="#plus"/></svg></span></summary>
+<div class="answer"><p>Развиваем фонематический слух через игры и песни. Ребёнок различает звуки, учится понимать просьбы и повторяет простые фразы. Например, на «Where’s the bear?» находит любимого мишку.</p><a href="#price" class="textlink" data-step="0">Рассчитать стоимость <svg aria-hidden="true" class="ico arrow"><use href="#go"/></svg></a></div></details>
+<details name="courses">
+<summary><span class="num">02</span><span><strong>SPEAK</strong><small>6-8 лет • 45 мин</small></span><span class="round"><svg aria-hidden="true" class="ico"><use href="#plus"/></svg></span></summary>
+<div class="answer"><p>Разыгрываем диалоги в магазине или в гостях. Знакомые слова складываются в целые фразы. Ребёнок постепенно перестаёт стесняться, задаёт вопросы и отвечает без подсказки.</p><a href="#price" class="textlink" data-step="1">Рассчитать стоимость <svg aria-hidden="true" class="ico arrow"><use href="#go"/></svg></a></div></details>
+<details name="courses">
+<summary><span class="num">03</span><span><strong>READ и школьники</strong><small>После I Can Speak • 60 мин</small></span><span class="round"><svg aria-hidden="true" class="ico"><use href="#plus"/></svg></span></summary>
+<div class="answer"><p>Учимся читать по методике цветочтения. Цвет подсказывает, как произнести букву или сочетание букв в знакомом слове. На коротких историях разбираем грамматику и закрепляем её в диалогах.</p><a href="#price" class="textlink" data-step="2">Рассчитать стоимость <svg aria-hidden="true" class="ico arrow"><use href="#go"/></svg></a></div></details>
+<details name="courses">
+<summary><span class="num">04</span><span><strong>Взрослые и киноклубы</strong><small>Разговорная практика • 60 мин</small></span><span class="round"><svg aria-hidden="true" class="ico"><use href="#plus"/></svg></span></summary>
+<div class="answer"><p>Смотрим и разбираем сцены из фильмов и сериалов в оригинале. Обсуждаем поступки героев и переносим их реплики в собственные диалоги. Так проще преодолеть языковой барьер.</p><a href="#price" class="textlink" data-step="3">Рассчитать стоимость <svg aria-hidden="true" class="ico arrow"><use href="#go"/></svg></a></div></details>
+</div>
+</section>
+<section class="section wrap" id="price">
+<div class="reveal"><div class="label">Калькулятор</div><h2>Сколько стоят <em>занятия?</em></h2></div>
+<div class="pricing reveal">
+<div class="box glass bg-white/80 backdrop-blur-xl border-[#142B26]/10 options">
+<fieldset><legend><span>01</span>Ступень и длительность</legend>
+<div class="choices "><label class="pick"><input type="radio" name="duration" value="30"><span>30 минут<small>Sing, до 5 лет</small></span></label><label class="pick"><input type="radio" name="duration" value="45" checked><span>45 минут<small>Speak</small></span></label><label class="pick"><input type="radio" name="duration" value="60"><span>60 минут<small>Read и взрослые</small></span></label></div></fieldset>
+<fieldset><legend><span>02</span>Формат занятий</legend>
+<div class="choices formats"><label class="pick"><input type="radio" name="format" value="0" checked><span>Мини-группа<small>до 5 человек</small></span></label><label class="pick"><input type="radio" name="format" value="1"><span>В паре<small>2 ученика</small></span></label><label class="pick"><input type="radio" name="format" value="2"><span>Индивидуально<small>1 ученик</small></span></label></div><p role="status" id="hint" hidden>Для малышей доступны пара или индивидуально</p></fieldset>
+<fieldset><legend><span>03</span>Пакет уроков</legend>
+<div class="choices "><label class="pick"><input type="radio" name="pack" value="1"><span>Пробный<small>1 занятие</small></span></label><label class="pick"><input type="radio" name="pack" value="4" checked><span>4 урока<small>Абонемент</small></span></label><label class="pick"><input type="radio" name="pack" value="8"><span>8 уроков<small class="deal">Выгода 10%</small></span></label></div></fieldset>
+</div>
+<aside class="box dark total">
+<div class="label">Ваш расчёт</div>
+<div aria-live="polite" aria-atomic="true">
+<h3 id="program"></h3>
+<dl class="bill"><div><dt>Формат</dt><dd id="kind"></dd></div><div><dt>Занятий</dt><dd id="lessons"></dd></div>
+<div><dt>Один урок</dt><dd id="unit"></dd></div></dl></div>
+<div class="cost"><div class="flexrow"><span>Итого</span><span id="saving"></span></div><output class="display" id="amount" aria-live="polite"></output></div>
+<button class="btn fire" id="apply">Записаться с этим расчётом <svg aria-hidden="true" class="ico arrow"><use href="#go"/></svg></button>
+</aside>
+</div>
+</section>
+<section class="section wrap" id="team">
+<div class="reveal"><div class="label">Команда TINY TALKERS</div><h2>Давайте <em>познакомимся</em></h2></div>
+<div class="team">
+<article class="box glass bg-white/80 backdrop-blur-xl border-[#142B26]/10 person reveal">
+<div class="initial" aria-hidden="true">КВ</div><h3>Катерина Вострикова</h3><div class="role">Основатель школы</div>
+<p class="copy">Окончила СПбГУЭФ с отличием. Училась в Университете Пьер Мендес-Франс в Гренобле, Франция. Подтвердила знание английского международными сертификатами.</p>
+<div class="badges"><span>СПбГУЭФ</span><span>Гренобль</span><span>C1 Advanced</span><span>BEC Higher</span><span>IELTS 7.5</span></div>
+</article>
+<article class="box person reveal">
+<div class="initial" aria-hidden="true">ВА</div><h3>Валерия Азарова</h3><div class="role">Преподаватель английского и детский психолог</div>
+<p class="copy">Окончила МГУ им. М. В. Ломоносова и Московский институт психоанализа. Специализируется на бережном обучении детей, в том числе с дислексией и СДВГ.</p>
+<div class="badges"><span>МГУ</span><span>Московский институт психоанализа</span></div>
+</article>
+</div>
+</section>
+<section class="wrap cta box dark reveal">
+<div class="label">Пробный урок</div><h2>Начнём с простого <em>Hello?</em></h2>
+<button class="btn fire" data-trial>Записаться на пробный урок <svg aria-hidden="true" class="ico arrow"><use href="#go"/></svg></button>
+</section>
+</main>
+<footer class="wrap">
+<div class="flexrow"><a class="brand" href="#start"><svg aria-hidden="true"><use href="#logo"/></svg>TINY TALKERS</a><a class="textlink" href="https://t.me/katerinavostrikova" target="_blank" rel="noopener noreferrer">Telegram <svg aria-hidden="true" class="ico"><use href="#up"/></svg></a></div>
+<div class="flexrow foot"><span>© TINY TALKERS • ИП Вострикова Екатерина Игоревна</span><button class="under" data-policy>Политика конфиденциальности</button></div>
+</footer>
+<dialog id="booking" aria-labelledby="modalTitle">
+<div class="inside">
+<button class="close" aria-label="Закрыть"><svg aria-hidden="true" class="ico"><use href="#plus"/></svg></button>
+<div class="label">TINY TALKERS</div><h2 id="modalTitle">Пробный урок</h2>
+<form id="signup" method="post">
+<!-- Вставьте ключ Web3Forms в значение value. -->
+<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+<div class="plan"><b id="summary"></b><span id="subtotal"></span><br><button type="button" class="under" id="edit">Изменить расчёт</button></div>
+<label class="field">Имя родителя или ученика<input id="person" name="name" placeholder="Например, Анна" autocomplete="given-name" required maxlength="60" pattern=".*[A-Za-zА-Яа-яЁё].*" title="Введите имя"></label>
+<label class="field">Телефон<input type="tel" inputmode="tel" autocomplete="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required pattern="\+7 \([3489][0-9]{2}\) [0-9]{3}-[0-9]{2}-[0-9]{2}" title="Российский номер из 10 цифр после +7"></label>
+<fieldset><legend>Куда вам удобнее написать?</legend><div class="choices">
+<label class="pick"><input type="radio" name="channel" value="Telegram" checked><span>Telegram</span></label>
+<label class="pick"><input type="radio" name="channel" value="MAX"><span>MAX</span></label>
+</div></fieldset>
+<div class="consent"><input type="checkbox" required id="agree"><div><label for="agree">Даю согласие на обработку персональных данных</label> <button class="under" type="button" data-consent>для записи на занятия</button>.<br><button type="button" class="under" data-policy>Политика конфиденциальности</button></div></div>
+<button class="btn fire" type="submit"><span id="send" aria-live="polite">Отправить заявку</span> <svg aria-hidden="true" class="ico arrow"><use href="#go"/></svg></button>
+<div class="note" id="status" role="alert" hidden></div>
+</form>
+<div id="confirmed" hidden>
+<div class="mark mint"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></div>
+<h2 id="doneTitle">Заявка отправлена.</h2>
+<p id="doneText">Мы напишем вам в выбранный мессенджер в ближайшее время</p>
+<div id="demoReceipt" hidden>
+<dl>
+<dt>Имя</dt><dd id="demoName"></dd>
+<dt>Телефон</dt><dd id="demoPhone"></dd>
+<dt>Связь</dt><dd id="demoChannel"></dd>
+<dt>Тариф</dt><dd><span id="demoTariff"></span><span id="demoPlan"></span></dd>
+<dt>Итого</dt><dd id="demoTotal"></dd>
+</dl>
+<small id="demoNote">Деморежим. Данные остались в браузере.</small>
+</div>
+<button type="button" class="btn" data-back>Закрыть</button>
+</div>
+</div>
+</dialog>
+<dialog id="privacy" class="legal" aria-labelledby="privacyTitle">
+<div class="inside">
+<button class="close" aria-label="Закрыть"><svg aria-hidden="true" class="ico"><use href="#plus"/></svg></button>
+<div class="label">TINY TALKERS</div><h2 id="privacyTitle">Политика конфиденциальности</h2>
+<p>Оператор персональных данных онлайн-школы TINY TALKERS - ИП Вострикова Екатерина Игоревна. Политика описывает работу с заявками в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+<h3>Какие данные нужны и зачем</h3>
+<p>Оператор использует имя, телефон, выбор мессенджера, параметры уроков, расчёт стоимости и сведения о согласии, чтобы ответить на заявку, подобрать программу и согласовать время занятий. Основание - ваше согласие (п. 1 ч. 1 ст. 6 и ст. 9 закона № 152-ФЗ). Отправка добровольна. Для ребёнка заявку оформляет родитель или законный представитель, указывая свои контакты. Сведения о здоровье не требуются.</p>
+<h3>Как обрабатывается заявка</h3>
+<p>После нажатия «Отправить заявку» браузер передаёт данные формы по защищённому соединению сервису Web3Forms для доставки на электронную почту оператора. При обработке заявки возможна передача данных за пределы России. Подробнее об обработке данных можно узнать в <a class="under" href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer">политике Web3Forms</a>.</p>
+<p>Выбор Telegram или MAX сообщает школе, где вы хотите получить ответ. Школа свяжется с вами в выбранном мессенджере. Передавать заявку через чат самостоятельно не нужно.</p>
+<p>Для оформления и работы страницы браузер загружает шрифты Google Fonts и скрипты с CDN Tailwind и Cloudflare. При загрузке ресурсам доступны технические данные соединения, включая IP-адрес. Сайт не подключает рекламные счётчики.</p>
+<h3>Хранение и защита</h3>
+<p>Оператор вручную и с применением средств автоматизации получает, записывает, систематизирует, хранит, уточняет, использует, блокирует, удаляет и уничтожает данные. Доступ ограничивается лицами, которым он нужен для обработки заявки. Меры защиты включают контроль доступа к устройствам и аккаунтам, защиту паролями и удаление ненужных копий.</p>
+<p>Данные заявки используются до согласования занятий или отказа от записи. После достижения цели или отзыва согласия оператор прекращает обработку и уничтожает данные не позднее 30 дней, если закон не предусматривает другого основания или срока. Уничтожение включает удаление сообщений и записей, находящихся под контролем оператора. Публикация данных и рекламная рассылка не предусмотрены.</p>
+<h3>Ваши права и обращения</h3>
+<p>Вы можете запросить информацию об обработке, потребовать уточнения, блокирования или удаления данных, отозвать согласие, обратиться в Роскомнадзор или в суд. Напишите в Telegram <a class="under" target="_blank" rel="noopener noreferrer" href="https://t.me/katerinavostrikova">@katerinavostrikova</a> с темой обращения и датой заявки. Для защиты данных оператор может запросить подтверждение личности.</p>
+<button class="btn" data-back>Закрыть</button></div>
+</dialog>
+<dialog id="permission" class="legal" aria-labelledby="consentTitle">
+<div class="inside">
+<button class="close" aria-label="Закрыть"><svg aria-hidden="true" class="ico"><use href="#plus"/></svg></button>
+<h2 id="consentTitle">Согласие на обработку персональных данных</h2>
+<p>Я свободно и добровольно даю ИП Востриковой Екатерине Игоревне согласие на обработку моего имени, телефона, выбранного мессенджера, параметров и стоимости обучения, сведений о согласии для ответа на заявку, подбора программы и согласования времени занятий.</p>
+<p>Разрешаю сбор, запись, систематизацию, хранение, уточнение, использование, блокирование, удаление и уничтожение этих данных с применением средств автоматизации и без них, а также передачу данных через Web3Forms на электронную почту оператора и связь со мной в выбранном мессенджере для обработки заявки. Для записи ребёнка указываю свои данные как законный представитель.</p>
+<p>Согласие действует до достижения указанной цели или моего отзыва через Telegram <a class="under" target="_blank" rel="noopener noreferrer" href="https://t.me/katerinavostrikova">@katerinavostrikova</a>. Согласие не распространяется на рекламу и публикацию моих данных.</p>
+<button class="btn" data-back>Вернуться к заявке</button>
+</div>
+</dialog>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+const put=(id,t)=>$('#'+id).textContent=t;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const nav=$('#nav'),menu=$('.menu');
+// Вписываем строки с учётом метрик загруженного шрифта.
+function fitTitle(){
+ const title=$('h1'),phone=innerWidth<=620;
+ title.style.fontSize='';
+ const lines=phone?all('h1 em,h1 .mline'):all('h1>span');
+ let width=0;
+ for(const el of lines){
+  const before=el.style.cssText;
+  el.style.cssText='display:inline-block;width:max-content;white-space:nowrap';
+  width=Math.max(width,el.getBoundingClientRect().width);
+  el.style.cssText=before;
+ }
+ if(width>title.clientWidth-4)title.style.fontSize=(parseFloat(getComputedStyle(title).fontSize)*(title.clientWidth-4)/width)+'px';
+}
+fitTitle();
+document.fonts?.addEventListener('loadingdone',fitTitle);
+window.addEventListener('resize',fitTitle,{passive:true});
+function toggleMenu(show){
+ nav.classList.toggle('open',show);
+ menu.setAttribute('aria-expanded',show);
+ menu.querySelector('use').setAttribute('href',show?'#plus':'#bars');
+ menu.querySelector('svg').style.transform=show?'rotate(45deg)':'';
+}
+menu.onclick=()=>toggleMenu(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))toggleMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)});
+// При любом состоянии наблюдателя текст остаётся полностью видимым.
+if(typeof IntersectionObserver==='function'&&!reduced.matches){
+ const watcher=new IntersectionObserver(entries=>{
+   for(const e of entries)if(e.isIntersecting){
+     e.target.classList.add('arrived');watcher.unobserve(e.target);
+   }
+ },{rootMargin:'0px 0px 24px',threshold:0});
+ for(const el of all('.reveal'))watcher.observe(el);
+}
+const rates={30:[null,800,1200],45:[900,1200,1800],60:[1200,1800,2400]};
+const formats=['Мини-группа','В паре','Индивидуально'];
+const rub=n=>n.toLocaleString('ru-RU')+' ₽';
+const picked=name=>$('input[name="'+name+'"]:checked').value;
+const radio=(name,value)=>$('input[name="'+name+'"][value="'+value+'"]');
+let selectedCourse='',plan;
+function calculate(count=+picked('pack')){
+ const minutes=+picked('duration'),group=radio('format',0);
+ group.disabled=minutes===30;
+ $('#hint').hidden=!group.disabled;
+ if(group.disabled&&group.checked)radio('format',1).checked=true;
+ const format=+picked('format'),price=rates[minutes][format];
+ const per=count===8?price*9/10:price;
+ const course=minutes===30?'Sing':minutes===45?'Speak':selectedCourse||'Read и взрослые';
+ return {program:course+' • '+minutes+' мин',kind:formats[format],lessons:count,unit:rub(per),amount:rub(count*per),saving:count===8?'Экономия '+rub((price-per)*count):''};
+}
+function refresh(){
+ const quote=calculate();
+ for(const key in quote)put(key,quote[key]);
+}
+$('.options').onchange=e=>{
+ if(e.target.name==='duration')selectedCourse='';
+ refresh();
+};
+for(const item of all('[data-step]'))item.onclick=()=>{
+ const i=+item.dataset.step;
+ selectedCourse=['','','Read','Взрослые'][i];
+ radio('duration',[30,45,60,60][i]).checked=true;refresh();
+};
+refresh();
+const booking=$('#booking'),form=$('#signup'),phone=$('#phone');
+for(const dlg of all('dialog')){
+ dlg.querySelector('.close').onclick=()=>dlg.close();
+ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+ const back=dlg.querySelector('[data-back]');
+ if(back)back.onclick=()=>dlg.close();
+}
+for(const button of all('[data-policy]'))button.onclick=()=>$('#privacy').showModal();
+$('[data-consent]').onclick=()=>$('#permission').showModal();
+const confirmed=$('#confirmed'),statusBox=$('#status');
+let editing=false,pending=null;
+function clearError(){
+ statusBox.hidden=true;statusBox.textContent='';
+}
+function showError(message){
+ statusBox.hidden=false;statusBox.textContent=message;
+ statusBox.scrollIntoView({block:'nearest'});
+}
+function busy(value){
+ form.setAttribute('aria-busy',String(value));
+ for(const field of form.querySelectorAll('input:not([type=hidden]),#edit,[type=submit]'))field.disabled=value;
+ put('send',value?'Отправляем...':'Отправить заявку');
+}
+form.addEventListener('input',clearError);
+booking.addEventListener('close',()=>{
+ pending?.abort();pending=null;busy(false);
+ $('#demoReceipt').hidden=true;
+ for(const el of all('#demoReceipt [id]:not(#demoNote)'))el.textContent='';
+ if(!editing)form.reset();
+ editing=false;
+});
+function openBooking(trial){
+ clearError();
+ form.hidden=false;confirmed.hidden=true;$('#modalTitle').hidden=false;
+ booking.setAttribute('aria-labelledby','modalTitle');
+ booking.removeAttribute('aria-describedby');
+ plan=trial?calculate(1):calculate();
+ put('modalTitle',plan.lessons===1?'Пробный урок':'Запись на занятия');
+ put('summary',plan.program+' • '+plan.kind);
+ put('subtotal',plan.lessons===1?'Пробный урок за '+plan.amount:plan.lessons+' × '+plan.unit+' = '+plan.amount+(plan.saving?' (скидка 10%)':''));
+ $('#agree').checked=false;
+ booking.showModal();booking.scrollTop=0;
+}
+for(const b of all('[data-trial]'))b.onclick=()=>openBooking(true);
+$('#apply').onclick=()=>openBooking(false);
+$('#edit').onclick=()=>{
+ editing=true;radio('pack',plan.lessons).checked=true;refresh();booking.close();
+ $('#price').scrollIntoView();radio('duration',picked('duration')).focus({preventScroll:true});
+};
+function mask(digits){
+ const d=digits.slice(0,10);
+ return '+7 '+(d?'('+d.slice(0,3):'')+(d.length>3?') '+d.slice(3,6):'')+(d.length>6?'-'+d.slice(6,8):'')+(d.length>8?'-'+d.slice(8):'');
+}
+phone.onfocus=()=>{if(!phone.value)phone.value=mask('')};
+phone.onblur=()=>{if(phone.value.trim()==='+7')phone.value=''};
+phone.oninput=()=>{
+ let s=phone.value,d=s.replace(/\D/g,''),pos=phone.selectionStart;
+ let tail=s.slice(pos).replace(/\D/g,'').length;
+ if(s.startsWith('+7')||d.length===11&&/^[78]/.test(d))d=d.slice(1);
+ if(d.length===11&&/^[78]/.test(d))d=d.slice(1);
+ phone.value=mask(d);
+ let k=phone.value.length;
+ while(k>3&&tail>0)if(/\d/.test(phone.value[--k]))tail--;
+ phone.setSelectionRange(k,k);
+};
+phone.onpaste=e=>{
+ const raw=e.clipboardData?.getData('text')||'';
+ let d=raw.replace(/\D/g,'');
+ if(d.length>=10){
+  e.preventDefault();
+  if(d.length===11&&/^[78]/.test(d))d=d.slice(1);
+  phone.value=d.length===10?mask(d):mask('');
+  clearError();
+ }
+};
+phone.onkeydown=e=>{
+ if(e.key==='Backspace'&&phone.selectionStart===phone.selectionEnd&&phone.selectionStart<=3)e.preventDefault();
+};
+form.onsubmit=async e=>{
+ e.preventDefault();
+ if(pending||form.hidden||!form.reportValidity())return;
+ clearError();
+ const key=form.elements.access_key.value.trim();
+ // Оставляем единственную заменяемую заглушку в поле access_key.
+ const demo=key===('YOUR_'+'ACCESS_KEY');
+ if(!key){
+  showError('Ключ формы не указан. Данные не отправлены.');
+  return;
+ }
+ const data={
+  access_key:key,
+  subject:'TINY TALKERS | '+(plan.lessons===1?'Пробный урок':'Запись на занятия'),
+  name:$('#person').value.trim(),phone:phone.value,messenger:picked('channel'),
+  tariff:plan.lessons===1?'Пробный урок':'Абонемент на '+plan.lessons+' уроков',
+  program:plan.program,format:plan.kind,lessons:plan.lessons,
+  price_per_lesson:plan.unit,total:plan.amount,discount:plan.lessons===8?'10%':'0%',
+  consent:'Согласие на обработку персональных данных для записи на занятия получено',
+  consent_time:new Date().toISOString()
+ };
+ const request=new AbortController();
+ pending=request;busy(true);
+ let timer;
+ try{
+  if(demo){
+   await new Promise(resolve=>{
+    timer=setTimeout(resolve,500);
+    request.signal.addEventListener('abort',resolve,{once:true});
+   });
+   if(request.signal.aborted||pending!==request||!booking.open)return;
+   put('demoName',data.name);
+   put('demoPhone',data.phone);
+   put('demoChannel',data.messenger);
+   put('demoTariff',data.tariff);
+   put('demoPlan',data.program+' • '+data.format);
+   put('demoTotal',data.total);
+  }else{
+   timer=setTimeout(()=>request.abort(),15000);
+   const response=await fetch('https://api.web3forms.com/submit',{
+    method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify(data),signal:request.signal,redirect:'error',credentials:'omit'
+   });
+   const result=await response.json();
+   if(pending!==request||!booking.open)return;
+   if(!response.ok||result.success!==true){
+    showError('Не удалось отправить заявку. Проверьте данные и повторите попытку.');
+    return;
+   }
+  }
+  $('#demoReceipt').hidden=!demo;
+  form.reset();form.hidden=true;$('#modalTitle').hidden=true;
+  confirmed.hidden=false;booking.scrollTop=0;
+  booking.setAttribute('aria-labelledby','doneTitle');
+  booking.setAttribute('aria-describedby',demo?'doneText demoReceipt':'doneText');
+  confirmed.querySelector('button').focus({preventScroll:true});
+ }catch(err){
+  if(pending===request&&booking.open)showError('Не удалось подтвердить отправку. Проверьте подключение и попробуйте ещё раз.');
+ }finally{
+  clearTimeout(timer);
+  if(pending===request){pending=null;busy(false)}
+ }
+};
+</script>
+<!-- Процедурная карта и два способа отрисовки одной сцены -->
+<script>
+(()=>{
+const stage=$('.stage'),PI=Math.PI,TAU=2*PI;
+const {sin,cos,sqrt}=Math;
+const make=(w,h=w)=>Object.assign(document.createElement('canvas'),{width:w,height:h});
+function stops(g,list){
+ list.forEach((v,i)=>Array.isArray(v)?g.addColorStop(...v):g.addColorStop(i/(list.length-1),v));
+ return g;
+}
+function atlas(){
+ const image=make(2048,1024),c=image.getContext('2d'),k=image.width/360;
+ c.fillStyle=stops(c.createLinearGradient(0,0,0,1024),['#e1f4ee','#a8d7ce','#79b6ac','#428d88','#87bdb2']);
+ c.fillRect(0,0,2048,1024);
+ c.translate(1024,512);c.scale(k,-k);
+ c.beginPath();
+ for(let i=-180;i<=180;i+=15){c.moveTo(i,-90);c.lineTo(i,90)}
+ for(let i=-75;i<=75;i+=15){c.moveTo(-180,i);c.lineTo(180,i)}
+ c.strokeStyle='#fff7d685';c.lineWidth=.27;c.stroke();
+ // Береговые линии в градусах долготы и широты
+ const land=[
+ '-17 15 -16 23 -10 28 -9 32 -5 36 0 36 9 37 12 33 17 31 20 33 25 31 31 31 34 29 38 20 43 12 51 12 48 5 42 -1 39 -5 40 -11 35 -17 35 -21 32 -25 28 -32 20 -35 17 -31 14 -23 12 -17 13 -10 10 -4 9 4 5 5 1 5 -7 4 -14 9',
+ '43 -23 44 -16 49 -12 50 -16 46 -25',
+ '-9 36 -9 43 -2 43 -1 46 -5 48 0 49 4 51 8 54 9 57 11 57 10 54 14 54 20 55 24 59 30 60 24 60 22 64 25 66 23 66 17 60 16 56 13 56 11 59 6 58 5 62 12 65 16 69 25 71 32 70 40 67 34 66 34 64 42 65 50 69 61 69 68 73 72 69 78 73 98 77 105 74 115 73 131 72 146 73 160 69 179 69 179 63 170 64 160 60 157 51 155 57 162 62 150 60 137 55 141 49 131 43 128 40 128 35 125 38 121 40 118 39 121 36 120 33 122 30 117 24 110 21 106 21 109 15 107 10 102 13 99 10 104 2 100 5 97 14 93 21 88 22 80 15 80 10 77 8 73 16 72 20 69 23 65 25 58 25 51 27 48 30 51 25 55 25 57 23 59 22 55 17 48 14 43 13 40 20 35 28 35 32 32 36 29 36 26 39 27 41 33 42 38 41 41 42 37 45 34 44 31 46 28 45 28 42 24 40 24 37 22 38 20 41 16 44 13 45 15 42 18 40 16 38 13 41 9 44 6 43 3 43 0 40 -2 37',
+ '-6 50 -4 52 -5 54 -3 55 -6 57 -4 58 0 57 -2 55 1 53 2 51',
+ '-10 52 -10 54 -7 55 -6 53 -7 51','8 41 9 43 10 41 9 39 8 39','12 38 15 38 15 37','-24 64 -19 66 -13 65 -17 63',
+ '-74 77 -60 81 -37 83 -18 81 -21 75 -27 71 -23 68 -39 64 -44 60 -49 63 -55 67 -52 72 -62 76',
+ '-81 8 -76 11 -70 12 -64 10 -59 8 -52 4 -50 0 -43 -2 -35 -6 -37 -13 -40 -18 -42 -23 -49 -26 -53 -33 -59 -38 -62 -41 -66 -47 -68 -53 -73 -55 -75 -48 -74 -40 -72 -34 -71 -21 -76 -12 -81 -5 -79 1',
+ '-168 66 -152 71 -136 69 -122 72 -108 68 -100 74 -81 72 -90 63 -78 57 -79 62 -66 59 -57 52 -65 48 -60 46 -70 43 -73 40 -76 36 -81 31 -81 25 -85 30 -94 29 -97 24 -93 18 -86 21 -83 14 -77 8 -84 9 -91 14 -105 20 -114 29 -123 39 -124 49 -131 55 -145 61 -160 58',
+ '112 -22 115 -15 122 -14 131 -11 136 -15 142 -10 146 -19 153 -26 151 -34 146 -39 140 -36 132 -32 124 -34 115 -35',
+ '129 32 136 35 141 42 145 43 142 38 134 33','97 5 105 -4 115 -7 106 -7','109 1 117 6 118 0 115 -4 110 -2','121 17 124 11 125 7 122 8','133 -2 142 -4 150 -8 140 -8','80 9 82 7 81 5 80 7'
+ ];
+ let seed=23;
+ const rnd=()=>((seed=seed*16807%2147483647)/2147483647);
+ const outline=new Path2D();
+ function coast(x,y,u,v){
+  if((x-u)**2+(y-v)**2<.22){outline.lineTo(u,v);return}
+  const a=(x+u)/2+(y-v)*(rnd()-.5)*.24,b=(y+v)/2+(u-x)*(rnd()-.5)*.24;
+  coast(x,y,a,b);coast(a,b,u,v);
+ }
+ for(const s of land){
+  const a=s.split(' ').map(Number);outline.moveTo(a[0],a[1]);
+  for(let i=0;i<a.length;i+=2)coast(a[i],a[i+1],a[(i+2)%a.length],a[(i+3)%a.length]);
+  outline.closePath();
+ }
+ outline.moveTo(53,45);outline.ellipse(51,42,2,5,.25,0,TAU);outline.closePath();
+ c.shadowColor='#16494799';c.shadowBlur=10;c.shadowOffsetY=8;c.shadowOffsetX=3;
+ c.fillStyle='#98632e';c.fill(outline,'evenodd');
+ c.shadowColor='transparent';c.translate(0,.75);c.strokeStyle='#ba8c52';c.lineWidth=.65;c.stroke(outline);
+ c.fillStyle=stops(c.createLinearGradient(-55,55,50,-40),['#f5d399','#ffefcc','#e2b875','#fff1ce','#dfb170']);
+ c.fill(outline,'evenodd');c.translate(0,.35);c.strokeStyle='#fff4d5';c.lineWidth=.37;c.stroke(outline);
+ const pixels=c.getImageData(0,0,2048,1024),data=pixels.data;
+ for(let i=0;i<data.length;i+=4){
+  const n=(rnd()-.5)*(data[i]>data[i+2]?27:6);
+  data[i]+=n;data[i+1]+=n;data[i+2]+=n;
+ }
+ c.putImageData(pixels,0,0);
+ return image;
+}
+const map=atlas(),R=142;
+const rings=[[254,.26,-.33,1.8],[231,.32,.27,1.05]];
+const beads=[[-279,83,23,0],[219,-22,19,1],[-182,-53,11,2],[298,77,8,2],[-388,12,8,3],[163,119,8,3],[-81,139,6,2],[394,-5,13,0]];
+const colors=[['#ebfff6','#98c4b8','#528d82','#24554e','#70a798'],['#fff2d6','#ffa673','#eb7344','#b24a26','#e28b54'],['#fffdf2','#f8da9c','#ce9853','#946028','#e6bb77'],['#fff','#fffcf2','#efe4cf','#c9ad8b','#ffe7ca']];
+function physical(T){
+ const renderer=new T.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});
+ renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
+ renderer.physicallyCorrectLights=true;
+ renderer.outputEncoding=T.sRGBEncoding;
+ const scene=new T.Scene(),camera=new T.OrthographicCamera(-480,480,180,-180,.1,1800);
+ camera.position.z=900;
+ // Шесть граней студийного окружения с рассеянными софтбоксами
+ const env=new T.CubeTexture(Array.from({length:6},(_,i)=>{
+  const panel=make(128),c=panel.getContext('2d');
+  c.fillStyle=stops(c.createLinearGradient(0,0,0,128),['#fff9e8','#ccb995','#345049','#b6cabc']);
+  c.fillRect(0,0,128,128);c.fillStyle=i===3?'#293b34':'#fff';c.fillRect(17,7,28,92);c.fillRect(49,7,6,92);
+  return panel;
+ }));
+ env.encoding=T.sRGBEncoding;env.needsUpdate=true;
+ function mesh(shape,params){
+  const m=new T.Mesh(shape,new T.MeshPhysicalMaterial({envMap:env,envMapIntensity:.65,clearcoat:.6,clearcoatRoughness:.22,...params}));
+  scene.add(m);return m;
+ }
+ const world=new T.CanvasTexture(map);world.encoding=T.sRGBEncoding;
+ world.anisotropy=Math.min(4,renderer.capabilities.getMaxAnisotropy());
+ const globe=mesh(new T.SphereGeometry(R,96,64),{
+  map:world,roughness:.48,metalness:.06,clearcoat:.66,clearcoatRoughness:.23,
+  envMapIntensity:.34,transparent:true,opacity:.91
+ });
+ const bands=rings.map(([r,k,a,w],i)=>{
+  const band=mesh(new T.TorusGeometry(r,w/2,8,192),{color:i?0xd77547:0xe9b35f,metalness:.54,roughness:.29,envMapIntensity:1.15});
+  band.rotation.order='ZXY';band.rotation.x=-Math.acos(k);band.rotation.z=-a;
+  return band;
+ });
+ const dots=beads.map(([x,y,r,p])=>mesh(new T.SphereGeometry(r,36,24),{color:colors[p][2],metalness:p===2?.55:.1,roughness:.32}));
+ scene.add(new T.HemisphereLight(0xfffcf4,0xc3dfd9,1.55));
+ const sun=new T.DirectionalLight(0xfff9ed,1.95);sun.position.set(-4,6,4);scene.add(sun);
+ const rim=new T.DirectionalLight(0xffdfa7,1.5);rim.position.set(4,2,-4);scene.add(rim);
+ return {
+  canvas:renderer.domElement,
+  size(h){renderer.setSize(Math.round(h*8/3),h,false)},
+  draw(t,lon,tilt,roll,bob){
+   globe.rotation.set(tilt,-PI/2-lon,-roll,'ZXY');
+   globe.position.y=-bob;
+   bands.forEach((b,i)=>{b.rotation.z=-rings[i][2]-roll*.25;b.position.y=-bob});
+   dots.forEach((m,i)=>{
+    const [x,y]=beads[i];m.position.set(x+4*cos(.7*t+i),-y-7*sin(1.1*t+i),180);
+   });
+   renderer.render(scene,camera);
+  }
+ };
+}
+// Резервный рендерер. Для каждой точки видимой полусферы
+// заранее вычисляются координаты в текстуре и коэффициент освещения.
+function software(){
+ const canvas=make(1440,540),c=canvas.getContext('2d');
+ const side=448,orb=make(side),p=orb.getContext('2d');
+ const src=map.getContext('2d').getImageData(0,0,2048,1024).data;
+ const out=p.createImageData(side,side),rgb=out.data;
+ const lookup=new Uint32Array(side*side),light=new Float32Array(side*side);
+ const tilt=.39;
+ for(let i=0;i<lookup.length;i++){
+  const x=2*(i%side+.5)/side-1,y=1-2*(Math.floor(i/side)+.5)/side;
+  const z=sqrt(1-x*x-y*y);if(!(z>0))continue;
+  const u=Math.atan2(x,z*cos(tilt)-y*sin(tilt)),v=Math.asin(y*cos(tilt)+z*sin(tilt));
+  lookup[i]=Math.floor((.5-v/PI)*1024)*2048+Math.floor((.5+u/TAU)*2048);
+  light[i]=.74+.23*z+.15*y-.105*x+.25*(1-z)**5;
+  rgb[i*4+3]=248;
+ }
+ let last=-1;
+ function project(lon){
+  const offset=Math.round(lon*2048/TAU);
+  if(last===offset)return;
+  last=offset;
+  for(let i=0;i<lookup.length;i++){
+   const l=light[i];if(!l)continue;
+   const a=lookup[i],j=((a&~2047)|((a+offset)&2047))*4,b=i*4;
+   rgb[b]=src[j]*l;rgb[b+1]=src[j+1]*l;rgb[b+2]=src[j+2]*l;
+  }
+  p.putImageData(out,0,0);
+ }
+ function circle(x,y,r,style){
+  c.beginPath();c.arc(x,y,r,0,TAU);c.fillStyle=style;c.fill();
+ }
+ function orbit(front,roll){
+  rings.forEach(([r,k,a,w],i)=>{
+   c.save();c.rotate(a+roll*.25);c.beginPath();c.ellipse(0,0,r,r*k,0,front?0:PI,front?PI:TAU);
+   c.strokeStyle=stops(c.createLinearGradient(-r,0,r,0),i?['#db9364','#c1572e','#ffdcaf','#cb6939','#ebad76']:['#c3883b','#ffe59f','#ae6e25','#ffefb6','#c5924a']);
+   c.lineWidth=w;c.stroke();c.restore();
+  });
+ }
+ return {canvas,size(h){
+  const scale=Math.min(devicePixelRatio||1,1.5);
+  canvas.height=Math.round(h*scale);canvas.width=Math.round(h*8/3*scale);
+ },draw(t,lon,tilt,roll,bob){
+  project(lon);
+  c.setTransform(canvas.width/960,0,0,canvas.height/360,canvas.width/2,canvas.height/2);
+  c.clearRect(-480,-180,960,360);
+  c.save();c.translate(0,bob);orbit(false,roll);
+  c.save();c.rotate(roll);c.drawImage(orb,-R,-R,2*R,2*R);c.restore();
+  circle(0,0,R,stops(c.createRadialGradient(0,0,0,0,0,R),['#ffffff00',[.68,'#fffed900'],[.905,'#bdedea36'],[.975,'#eefffc9c'],'#508579a1']));
+  c.save();c.rotate(-.63);c.scale(1,.5);
+  circle(0,-195,69,stops(c.createRadialGradient(0,-195,1,0,-195,69),['#ffffffa8','#ffffff00']));
+  c.restore();
+  c.beginPath();c.arc(0,0,R-5,3.55,5.1);c.lineWidth=2;
+  c.strokeStyle=stops(c.createLinearGradient(-R,0,60,0),['#ffffff00','#fffc','#ffffff00']);c.stroke();
+  orbit(true,roll);c.restore();
+  beads.forEach(([x,y,r,n],i)=>{
+   x+=4*cos(t*.7+i);y+=7*sin(t*1.1+i);
+   circle(x,y,r,stops(c.createRadialGradient(x-.39*r,y-.5*r,.015*r,x-.14*r,y-.16*r,1.26*r),colors[n]));
+  });
+ }};
+}
+let view,visible=true,frame=0,clock=0,prev=0,tx=0,ty=0,x=0,y=0;
+function render(now,force=false){
+ frame=0;
+ if(!visible||document.hidden)return;
+ const dt=Math.min(.05,(now-prev)/1000);
+ if(!reduced.matches)frame=requestAnimationFrame(t=>render(t));
+ if(!force&&dt<1/60-.001)return;
+ prev=now;
+ if(!reduced.matches){
+  clock+=dt;const smooth=1-Math.exp(-4.3*dt);
+  x+=(tx-x)*smooth;y+=(ty-y)*smooth;
+ }else{x=y=0}
+ try{
+  view.draw(clock,.21+.23*sin(clock*.21)+x*.34,.39+y*.12,.16+.035*sin(clock*.44)+y*.1+x*.04,4*sin(clock*.91));
+ }catch(e){
+  if(view.gpu)install(false);else throw e;
+ }
+}
+function resume(){
+ cancelAnimationFrame(frame);frame=requestAnimationFrame(t=>render(t,true));
+}
+function resize(){
+ view.size(Math.ceil(stage.clientHeight));resume();
+}
+function install(gpu){
+ let next;
+ try{next=gpu?physical(window.THREE):software()}
+ catch{next=software();gpu=false}
+ if(view)view.canvas.remove();
+ view=next;view.gpu=gpu;
+ if(gpu)view.canvas.addEventListener('webglcontextlost',()=>install(false),{once:true});
+ stage.append(view.canvas);resize();
+}
+if(window.THREE)install(true);
+else{
+ install(false);
+ $('#three').addEventListener('load',()=>install(true),{once:true});
+}
+stage.addEventListener('pointermove',e=>{
+ const rect=stage.getBoundingClientRect();
+ tx=Math.max(-1,Math.min(1,(e.clientX-rect.left-rect.width/2)/Math.min(rect.width/2,420)));
+ ty=(e.clientY-rect.top)/rect.height*2-1;
+},{passive:true});
+for(const evt of ['pointerleave','pointerup','pointercancel'])stage.addEventListener(evt,()=>{tx=ty=0});
+if(typeof IntersectionObserver==='function')new IntersectionObserver(([entry])=>{
+ visible=entry.isIntersecting;resume();
+}).observe(stage);
+document.addEventListener('visibilitychange',resume);
+reduced.addEventListener('change',resume);
+window.addEventListener('resize',resize,{passive:true});
+})();
+</script>
+</body>
+</html>
